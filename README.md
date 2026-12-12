@@ -1,51 +1,25 @@
-# 🚀 TestAPP - Manual de Usuario
+# Aorta · Biblioteca de cirugía vascular
 
-Bienvenido a **TestAPP**, la plataforma de entrenamiento inteligente diseñada para optimizar tu estudio mediante tests interactivos, análisis de rendimiento y personalización total.
+Aorta reúne guías clínicas, herramientas de cálculo, material de consulta y cuestionarios interactivos en español. La portada permite buscar por tema o recorrer el catálogo por categorías.
 
----
+**[Abrir la biblioteca en GitHub Pages](https://rico100100.github.io/Aorta/)**
 
-## 🌟 Características Principales
+## Qué encontrarás
 
-### 1. 📚 Modos de Entrenamiento
-- **Modo Estudio**: Feedback inmediato tras cada pregunta. Incluye explicaciones detalladas y soporte de **IA (Gemini/OpenRouter)** para resolver tus dudas al instante.
-- **Modo OPE**: Evalúa tus conocimientos en condiciones reales de oposición. Incluye un **Temporizador de Precisión** configurable (tiempo total o por pregunta) y corrección diferida al finalizar.
+| Sección | Recursos |
+| --- | --- |
+| [Guías clínicas](https://rico100100.github.io/Aorta/#guias) | Guías y resúmenes de la ESVS sobre patología aórtica, trauma vascular e infección protésica. Incluye la [guía ESVS 2026 sobre infección protésica vascular](https://rico100100.github.io/Aorta/2026-esvs-infeccion-protesica/). |
+| [Calculadoras](https://rico100100.github.io/Aorta/#calculadoras) | Herramientas de riesgo cardiovascular perioperatorio, VQI-CRI y fragilidad. |
+| [Técnicas y dispositivos](https://rico100100.github.io/Aorta/#tecnicas) | REBOA y ECMO, cierre vascular con ProGlide, requisitos anatómicos de endoprótesis y explantación abierta. |
+| [Temas de consulta](https://rico100100.github.io/Aorta/#consulta) | Tablas y guías sobre infecciones protésicas, vasculitis, tejido conectivo, farmacología y otros temas vasculares. |
+| [Cuestionarios](https://rico100100.github.io/Aorta/#estudio) | [TestAPP](https://rico100100.github.io/Aorta/testapp/) para practicar con historial y repaso de fallos, y [Preguntas 1](https://rico100100.github.io/Aorta/preguntas1/) como opción adicional. |
 
-### 2. 📂 Gestión Avanzada de Temas
-- **Carga Inteligente**: Soporte para múltiples archivos JSON.
-- **Organización por Categorías**: Agrupa tus temas en carpetas lógicas.
-- **Pesos y Perfiles Persistentes**:
-    - Ajusta el **% de relevancia** de cada tema para equilibrar tus tests.
-    - **Guardado Automático**: Tus configuraciones (temas seleccionados, pesos, perfiles) se guardan en el navegador para que retomes tu estudio exactamente donde lo dejaste.
-    - **Perfiles de Estudio**: Crea y carga presets (ej: "Examen Final", "Repaso Semanal") al instante.
+El [manual de TestAPP](testapp/README.md) explica cómo cargar preguntas, configurar sesiones y revisar los resultados.
 
-### 3. 🛠️ Ecosistema de Creación
-- **Creador Integrado**: Crea preguntas una a una o usa el modo **Bulk (Carga Masiva)** pegando texto desde Excel o Word.
-- **Notas Personales**: Añade tus propios apuntes y recordatorios a cada pregunta durante el estudio.
-- **Sincronización**: Exporta tus creaciones como archivos `.json` para compartirlas o guardarlas externamente.
+## Estructura y publicación
 
-### 4. 🔥 Supervivencia y Repaso
-- **Historial de Tests**: Revisa sesiones pasadas con detalle de cada acierto y error.
-- **Repaso de Fallos**: Localización de fallos por tema y contador **Global de Fallos** para pulir tus puntos débiles.
-- **Auto-Limpieza**: Las preguntas se eliminan de la lista de fallos conforme las vas acertando.
+- [`index.html`](index.html) contiene el catálogo y su buscador.
+- Cada recurso tiene una carpeta con su propio `index.html` y los archivos que necesita.
+- [`assets/aorta.css`](assets/aorta.css) contiene los estilos compartidos.
 
-### 5. 📊 Inteligencia de Datos
-- **Análisis Visual**: Gráficos de rendimiento por categorías y temas.
-- **Exportación Profesional**:
-    - **Excel (XLSX)** y **CSV**: Datos estructurados para análisis profundo.
-    - **PDF/Impresión**: Formato profesional optimizado para informes físicos.
-
----
-
-## 🛠️ Cómo empezar
-1. **Carga tus archivos**: Usa el botón "Cargar" o arrastra tus archivos `.json`.
-2. **Organiza**: Crea categorías para tus temas si tienes muchos cargados.
-3. **Configura**: Elige los temas, ajusta los porcentajes (o carga un **Perfil** existente) y define si quieres límite de tiempo.
-4. **¡Lánzate!**: Pulsa "Iniciar Test" y domina tu materia.
-
----
-
-## 📝 Notas del Desarrollador
-*TestAPP es una SPA (Single Page Application) moderna, privada y ultrarrápida. Todos tus datos permanecen en tu dispositivo.*
-
----
-© 2026 TestAPP - Plataforma de Entrenamiento Inteligente
+GitHub Pages publica el sitio desde la raíz de la rama `main`. Para incorporar un recurso, añade su carpeta y enlaza su `index.html` desde la categoría correspondiente de la portada.
