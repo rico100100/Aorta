@@ -16,7 +16,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 92px; }
 .navbar {
   position: sticky; top: 0; z-index: 1500;
   display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
-  background: linear-gradient(90deg, rgba(7,86,160,.95), rgba(11,94,169,.95));
+  background: var(--aorta-gradient);
   backdrop-filter: blur(6px);
   padding: .7rem 1.1rem;
   border-bottom: 1px solid rgba(255,255,255,.18);
@@ -74,7 +74,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 .navbar {
   position: sticky; top: 0; z-index: 1200;
   display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
-  background: linear-gradient(90deg, rgba(7,86,160,.95), rgba(11,94,169,.95));
+  background: var(--aorta-gradient);
   backdrop-filter: blur(6px);
   padding: .7rem 1.1rem;
   border-bottom: 1px solid rgba(255,255,255,.18);
@@ -218,7 +218,12 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     .btn{background:var(--primary);color:#fff;border:none;padding:.5rem .85rem;border-radius:.45rem;cursor:pointer;font-weight:700}
     .btn:hover{background:var(--primary-600)}
     pre,code{font-family:"Roboto Mono",ui-monospace,Menlo,Consolas,monospace;font-size:.95rem}
-  </style>
+  @media screen and (max-width: 760px) {
+  .pro-container, #side-menu { min-width: 0; overflow-wrap: anywhere; }
+  .pro-container { padding: 1rem; }
+  #side-menu ul { min-width: 0; }
+}
+</style>
 
   <script>
   // Inserta 'Recomendación – ' en encabezados de tarjetas si falta, sin borrar texto.
@@ -238,6 +243,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 <link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<div class="aorta-module-bar"><a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a></div>
   <div class="pro-container">
   <span id="top"></span>
   <span id="top"></span>
@@ -724,7 +730,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     
 </head>
 <body>
-    <table class="tabla-profesional">
+    <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table class="tabla-profesional">
         <caption>
             Tabla 13. Rango de requisitos anatómicos según las Instrucciones de Uso de endoprótesis disponibles actualmente
         </caption>
@@ -867,7 +873,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
                 </td>
             </tr>
         </tfoot>
-    </table>
+    </table></div>
 
                 <div class="recommendation class-iia" data-class="IIa" data-number="26">
                     <div class="rec-header">Recomendación 26 (Nueva)</div>
@@ -1232,7 +1238,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
             <h2>Tabla 18. Resumen de opciones de tratamiento médico para la hipertensión intraabdominal y el síndrome compartimental abdominal</h2>
         </div>
         
-        <table>
+        <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table>
             <thead>
                 <tr>
                     <th>Categoría de Tratamiento</th>
@@ -1272,7 +1278,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
                     </td>
                 </tr>
             </tbody>
-        </table>
+        </table></div>
         
         <div class="comentario">
             <strong>Interpretación de los datos:</strong> Esta tabla proporciona un enfoque sistemático para el manejo médico de la HIA/SCA, organizando las intervenciones según su mecanismo de acción. El objetivo es abordar las causas subyacentes (aumento del volumen intraabdominal, disminución de la compliance de la pared abdominal) y mitigar las consecuencias fisiopatológicas (compromiso de la perfusión orgánica). La implementación temprana y combinada de estas estrategias puede prevenir la progresión hacia el síndrome compartimental abdominal completo, que requiere descompresión quirúrgica urgente.
@@ -1402,7 +1408,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 </head>
 <body>
   <div class="table-container">
-    <table>
+    <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table>
       <caption><strong>Tabla 19.</strong> Complicaciones a largo plazo después de la reparación quirúrgica abierta del aneurisma aórtico abdominal, y su incidencia dentro de cinco y 10–15 años.</caption>
       <thead>
         <tr>
@@ -1438,7 +1444,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
           <td>0.3–1.6%</td>
         </tr>
       </tbody>
-    </table>
+    </table></div>
   </div>
 
   <section class="commentary">
@@ -1453,8 +1459,8 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
       <li>Diseño profesional, claro y sobrio, óptimo para impresión y plataformas digitales profesionales.</li>
     </ul>
   </section>
-<table> <caption> Tabla 20. Complicaciones a largo plazo tras reparación endovascular de aneurisma de aorta abdominal </caption> <thead> <tr> <th>Complicación</th> <th>Significado</th> <th>Incidencia estimada<br>a cinco años</th> <th>Riesgo de ruptura*</th> </tr> </thead> <tbody> <tr> <td><strong>Endofuga Tipo 1</strong></td> <td>Fallo de sellado de zona</td> <td>5%</td> <td>Alto</td> </tr> <tr> <td>Tipo 1a</td> <td>Del sellado proximal</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 1b</td> <td>Del sellado distal</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 1c†</td> <td>Del oclusor ilíaco</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 2</strong></td> <td>Flujo retrógrado desde ramas laterales</td> <td>20–40%, persistente al año 2: 10%</td> <td>Bajo sin expansión; Intermedio con expansión</td> </tr> <tr> <td>Tipo 2a</td> <td>Un vaso visible</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 2b</td> <td>Más de un vaso visible</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 3</strong></td> <td>Fallo de empalme modular</td> <td>1–3%</td> <td>Alto</td> </tr> <tr> <td>Tipo 3a</td> <td>Separación/mala aposición</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 3b</td> <td>Rotura del injerto</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 4</strong></td> <td>Porosidad del injerto</td> <td></td> <td>Bajo</td> </tr> <tr> <td><strong>Endofuga indeterminada</strong></td> <td>Origen no claro</td> <td></td> <td>Intermedio</td> </tr> <tr> <td><strong>Crecimiento post-EVAR sin endofuga</strong></td> <td></td> <td>1%</td> <td>Intermedio</td> </tr> <tr> <td><strong>Infección de injerto</strong></td> <td></td> <td>0,5–1%</td> <td>Alto</td> </tr> <tr> <td><strong>Ruptura post-EVAR</strong></td> <td></td> <td>1–6%</td> <td>—</td> </tr> <tr> <td><strong>Obstrucción de injerto</strong></td> <td>Obstrucción/parálisis, incluyendo plegamiento</td> <td>0,5–1%</td> <td>Bajo</td> </tr> <tr> <td><strong>Migración</strong></td> <td>Migración proximal/distal</td> <td>0–9%</td> <td>Alto si asociado a Tipo 1</td> </tr> <tr> <td colspan="4"> * Riesgo de ruptura basado en estimaciones (bajo: < 1%/año; intermedio: 1–5%/año; alto: > 5%/año).<br> † En tratamiento con dispositivos aorto-uni-ilíacos. </td> </tr> <tr> <td colspan="4"> Comentario: Estos datos resumen las complicaciones tardías tras EVAR, destacando incidencia y riesgo de ruptura para cada tipo de endofuga y otras complicaciones. Las endofugas Tipo 1 y 3 conllevan mayor riesgo de ruptura, mientras que las Tipo 2 suelen ser benignas salvo expansión del saco aneurismático. </td> </tr> </tbody> </table>
-                <table> <thead> <tr> <th colspan="2"> Tabla 21. Factores de riesgo asociados con endofugas tipo 2 persistentes o de aparición tardía tras reparación endovascular del aneurisma de aorta abdominal </th> </tr> </thead> <tbody> <tr> <td colspan="2"> Factores de riesgo consistentemente informados en la literatura </td> </tr> <tr> <td>Ausencia de trombo circunferencial en el saco aneurismático o luz de gran flujo</td> <td>Asociado a mayor mantenimiento de flujo dentro del saco post-EVAR</td> </tr> <tr> <td>Número de ramas laterales aórticas patentes > 3</td> <td>Cada rama adicional aumenta riesgo de aporte-retorno colateral</td> </tr> <tr> <td>Patencia de la arteria mesentérica inferior</td> <td>Principal vaso de ingreso de la endofuga tipo 2</td> </tr> <tr> <td>Diámetro de la arteria mesentérica inferior ≥ 3 mm</td> <td>Mayor calibre favorece flujo significativo al saco</td> </tr> <tr> <td>Diámetro de arterias lumbares ≥ 2 mm</td> <td>Vías de drenaje eficaces mantienen presión dentro del saco</td> </tr> <tr> <td>Terapia anticoagulante</td> <td>Asocia menor trombosis sacular precoz</td> </tr> <tr> <td colspan="2"> Factores de riesgo adicionalmente confirmados por metaanálisis recientes (2020–2025) y recomendaciones de guías </td> </tr> <tr> <td>Edad avanzada</td> <td>Asociada con persistencia de endofugas en varios estudios</td> </tr> <tr> <td>Tabaquismo activo</td> <td>Incrementa riesgo de flujo colateral persistente</td> </tr> <tr> <td>Diámetro inicial del saco ≥ 60 mm</td> <td>Sacos grandes muestran más endofugas tipo 2 tardías</td> </tr> <tr> <td>Coilización de arterias hipogástricas</td> <td>Puede aumentar flujo por lumbares/IMA</td> </tr> <tr> <td>Ausencia de post-implant syndrome</td> <td>Asocia menor reacción inflamatoria y trombosis sacular reducida</td> </tr> </tbody> <tfoot> <tr> <td colspan="2"> <em>Comentario:</em> Estos datos reflejan factores anatómicos y clínicos que favorecen el mantenimiento del flujo colateral en el saco aneurismático tras EVAR, aumentando la probabilidad de endofuga tipo 2 persistente o tardía. <br> <em>Leyenda:</em> IMA: arteria mesentérica inferior; EVAR: reparación endovascular de aneurisma. </td> </tr> </tfoot> </table>
+<div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table> <caption> Tabla 20. Complicaciones a largo plazo tras reparación endovascular de aneurisma de aorta abdominal </caption> <thead> <tr> <th>Complicación</th> <th>Significado</th> <th>Incidencia estimada<br>a cinco años</th> <th>Riesgo de ruptura*</th> </tr> </thead> <tbody> <tr> <td><strong>Endofuga Tipo 1</strong></td> <td>Fallo de sellado de zona</td> <td>5%</td> <td>Alto</td> </tr> <tr> <td>Tipo 1a</td> <td>Del sellado proximal</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 1b</td> <td>Del sellado distal</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 1c†</td> <td>Del oclusor ilíaco</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 2</strong></td> <td>Flujo retrógrado desde ramas laterales</td> <td>20–40%, persistente al año 2: 10%</td> <td>Bajo sin expansión; Intermedio con expansión</td> </tr> <tr> <td>Tipo 2a</td> <td>Un vaso visible</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 2b</td> <td>Más de un vaso visible</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 3</strong></td> <td>Fallo de empalme modular</td> <td>1–3%</td> <td>Alto</td> </tr> <tr> <td>Tipo 3a</td> <td>Separación/mala aposición</td> <td colspan="2"></td> </tr> <tr> <td>Tipo 3b</td> <td>Rotura del injerto</td> <td colspan="2"></td> </tr> <tr> <td><strong>Endofuga Tipo 4</strong></td> <td>Porosidad del injerto</td> <td></td> <td>Bajo</td> </tr> <tr> <td><strong>Endofuga indeterminada</strong></td> <td>Origen no claro</td> <td></td> <td>Intermedio</td> </tr> <tr> <td><strong>Crecimiento post-EVAR sin endofuga</strong></td> <td></td> <td>1%</td> <td>Intermedio</td> </tr> <tr> <td><strong>Infección de injerto</strong></td> <td></td> <td>0,5–1%</td> <td>Alto</td> </tr> <tr> <td><strong>Ruptura post-EVAR</strong></td> <td></td> <td>1–6%</td> <td>—</td> </tr> <tr> <td><strong>Obstrucción de injerto</strong></td> <td>Obstrucción/parálisis, incluyendo plegamiento</td> <td>0,5–1%</td> <td>Bajo</td> </tr> <tr> <td><strong>Migración</strong></td> <td>Migración proximal/distal</td> <td>0–9%</td> <td>Alto si asociado a Tipo 1</td> </tr> <tr> <td colspan="4"> * Riesgo de ruptura basado en estimaciones (bajo: < 1%/año; intermedio: 1–5%/año; alto: > 5%/año).<br> † En tratamiento con dispositivos aorto-uni-ilíacos. </td> </tr> <tr> <td colspan="4"> Comentario: Estos datos resumen las complicaciones tardías tras EVAR, destacando incidencia y riesgo de ruptura para cada tipo de endofuga y otras complicaciones. Las endofugas Tipo 1 y 3 conllevan mayor riesgo de ruptura, mientras que las Tipo 2 suelen ser benignas salvo expansión del saco aneurismático. </td> </tr> </tbody> </table></div>
+                <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table> <thead> <tr> <th colspan="2"> Tabla 21. Factores de riesgo asociados con endofugas tipo 2 persistentes o de aparición tardía tras reparación endovascular del aneurisma de aorta abdominal </th> </tr> </thead> <tbody> <tr> <td colspan="2"> Factores de riesgo consistentemente informados en la literatura </td> </tr> <tr> <td>Ausencia de trombo circunferencial en el saco aneurismático o luz de gran flujo</td> <td>Asociado a mayor mantenimiento de flujo dentro del saco post-EVAR</td> </tr> <tr> <td>Número de ramas laterales aórticas patentes > 3</td> <td>Cada rama adicional aumenta riesgo de aporte-retorno colateral</td> </tr> <tr> <td>Patencia de la arteria mesentérica inferior</td> <td>Principal vaso de ingreso de la endofuga tipo 2</td> </tr> <tr> <td>Diámetro de la arteria mesentérica inferior ≥ 3 mm</td> <td>Mayor calibre favorece flujo significativo al saco</td> </tr> <tr> <td>Diámetro de arterias lumbares ≥ 2 mm</td> <td>Vías de drenaje eficaces mantienen presión dentro del saco</td> </tr> <tr> <td>Terapia anticoagulante</td> <td>Asocia menor trombosis sacular precoz</td> </tr> <tr> <td colspan="2"> Factores de riesgo adicionalmente confirmados por metaanálisis recientes (2020–2025) y recomendaciones de guías </td> </tr> <tr> <td>Edad avanzada</td> <td>Asociada con persistencia de endofugas en varios estudios</td> </tr> <tr> <td>Tabaquismo activo</td> <td>Incrementa riesgo de flujo colateral persistente</td> </tr> <tr> <td>Diámetro inicial del saco ≥ 60 mm</td> <td>Sacos grandes muestran más endofugas tipo 2 tardías</td> </tr> <tr> <td>Coilización de arterias hipogástricas</td> <td>Puede aumentar flujo por lumbares/IMA</td> </tr> <tr> <td>Ausencia de post-implant syndrome</td> <td>Asocia menor reacción inflamatoria y trombosis sacular reducida</td> </tr> </tbody> <tfoot> <tr> <td colspan="2"> <em>Comentario:</em> Estos datos reflejan factores anatómicos y clínicos que favorecen el mantenimiento del flujo colateral en el saco aneurismático tras EVAR, aumentando la probabilidad de endofuga tipo 2 persistente o tardía. <br> <em>Leyenda:</em> IMA: arteria mesentérica inferior; EVAR: reparación endovascular de aneurisma. </td> </tr> </tfoot> </table></div>
 
                 <div class="recommendation class-i" data-class="I" data-number="86">
                     <div class="rec-header">Recomendación 86 (Modificada)</div>
@@ -1786,7 +1792,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
         <div class="highlight-box">
             <p>Debido al bajo riesgo de rotura de los AAI pequeños, se ha elevado el umbral para considerar la reparación electiva a un diámetro de <strong>≥40 mm</strong>. En la Recomendación 135 IIa C, se sugiere considerar la reparación a partir de este tamaño. Para aneurismas más pequeños, se aconseja una estrategia de vigilancia mediante ecografía. La Recomendación 134 IIa C propone un seguimiento cada tres años para diámetros de 20-24 mm, cada dos años para 25-29 mm y anualmente para diámetros ≥30 mm, siempre individualizando según las características del paciente.</p>
         </div>
-        <table>
+        <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table>
   <thead>
     <tr>
       <th>Diámetro del aneurisma</th>
@@ -1811,7 +1817,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
       <td>Seguir estrategias personalizadas según evolución clínica</td>
     </tr>
   </tbody>
-</table>
+</table></div>
         <h2>9.2 Tratamiento Quirúrgico</h2>
         <p>El objetivo del tratamiento es excluir el aneurisma para prevenir su crecimiento y rotura. En las últimas décadas, se ha producido un cambio significativo desde la cirugía abierta (RQA) hacia la reparación endovascular (EVAR), que se asocia con una menor morbimortalidad, una estancia hospitalaria más corta y menos complicaciones. La mortalidad perioperatoria con EVAR es de aproximadamente 0.7%, una cifra considerablemente menor que con la RQA, especialmente en el caso de aneurismas de la AII, que son técnicamente muy complejos de abordar de forma abierta.</p>
             <div class="card">
@@ -1879,7 +1885,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
             </ul>
             <p>La elección de la técnica debe ser individualizada (Recomendación 143), y el manejo de estos casos complejos debe centralizarse en centros de alto volumen con equipos multidisciplinares (Recomendación 142). Se requiere un régimen antibiótico y un plan de vigilancia postoperatorios individualizados (Recomendación 144).</p>
         </div>
-        <table> <caption> Tabla 23. Criterios diagnósticos sugeridos para aneurismas micóticos de aorta abdominal </caption> <thead> <tr> <th>Presentación clínica</th> <th>Pruebas de laboratorio</th> <th>hallazgos radiológicos</th> <th>Presentación quirúrgica</th> </tr> </thead> <tbody> <tr> <td>Dolor abdominal o lumbar, fiebre, sepsis o shock y infección concomitante</td> <td rowspan="2"> <div>Marcadores inflamatorios elevados (proteína C-reactiva, procalcitonina, recuento de leucocitos)</div> <div>Microbiología: hemocultivos o cultivo de pared aneurismática/peri-aórtica con patógenos comunes</div> <div>PCR 16S en muestra de tejido para detección de genoma bacteriano</div> </td> <td rowspan="2"> <div>Angio-TC o RM: aneurisma sacular, excéntrico o multilobulado con masa o gas peri-aórtico</div> <div>Signos de expansión rápida</div> <div>Imagen molecular (PET-FDG o gammagrafía leucocitaria): captación aumentada en pared aneurismática</div> </td> <td>Infección peri-aórtica</td> </tr> <tr> <td> </td> <td> </td> </tr> </tbody> <tfoot> <tr> <td colspan="4"> Comentario: Estos datos presentan los criterios clínicos, de laboratorio, imagenológicos y quirúrgicos necesarios para diagnosticar aneurismas micóticos de aorta abdominal. <br>Leyenda: Adaptado de Wanhainen et al., ESVS 2024 (Sección 6.1.1, recomendación I) – sin ensayos clínicos aleatorizados específicos ni metaanálisis recientes para este subgrupo. </td> </tr> </tfoot> </table>
+        <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table> <caption> Tabla 23. Criterios diagnósticos sugeridos para aneurismas micóticos de aorta abdominal </caption> <thead> <tr> <th>Presentación clínica</th> <th>Pruebas de laboratorio</th> <th>hallazgos radiológicos</th> <th>Presentación quirúrgica</th> </tr> </thead> <tbody> <tr> <td>Dolor abdominal o lumbar, fiebre, sepsis o shock y infección concomitante</td> <td rowspan="2"> <div>Marcadores inflamatorios elevados (proteína C-reactiva, procalcitonina, recuento de leucocitos)</div> <div>Microbiología: hemocultivos o cultivo de pared aneurismática/peri-aórtica con patógenos comunes</div> <div>PCR 16S en muestra de tejido para detección de genoma bacteriano</div> </td> <td rowspan="2"> <div>Angio-TC o RM: aneurisma sacular, excéntrico o multilobulado con masa o gas peri-aórtico</div> <div>Signos de expansión rápida</div> <div>Imagen molecular (PET-FDG o gammagrafía leucocitaria): captación aumentada en pared aneurismática</div> </td> <td>Infección peri-aórtica</td> </tr> <tr> <td> </td> <td> </td> </tr> </tbody> <tfoot> <tr> <td colspan="4"> Comentario: Estos datos presentan los criterios clínicos, de laboratorio, imagenológicos y quirúrgicos necesarios para diagnosticar aneurismas micóticos de aorta abdominal. <br>Leyenda: Adaptado de Wanhainen et al., ESVS 2024 (Sección 6.1.1, recomendación I) – sin ensayos clínicos aleatorizados específicos ni metaanálisis recientes para este subgrupo. </td> </tr> </tfoot> </table></div>
         <div class="card">
             <h4>10.2 Aneurisma Aórtico Abdominal Inflamatorio</h4>
             <p>El aneurisma inflamatorio representa el 5-10% de todos los AAA y se caracteriza por una <strong>marcada fibrosis periaórtica</strong> que puede adherirse y atrapar estructuras adyacentes como el duodeno, los uréteres o la vena cava. Suelen ser sintomáticos, con una tríada de dolor crónico, pérdida de peso y marcadores inflamatorios elevados. La <strong>Angio-TC</strong> revela un engrosamiento de la pared aórtica conocido como "signo del manto".</p>
@@ -2150,7 +2156,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 
             <h4>¿Qué tipos de cirugía existen?</h4>
             <p>Existen dos formas comunes: la cirugía abierta y la reparación endovascular (o "keyhole").</p>
-            <table>
+            <div class="aorta-table-scroll" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0"><table>
                 <thead>
                     <tr><th>Tipo de Cirugía</th><th>Ventajas</th><th>Desventajas</th></tr>
                 </thead>
@@ -2166,7 +2172,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
                         <td>Corte grande en el abdomen. Requiere anestesia general. Estancia hospitalaria más larga. Recuperación más lenta. Mayor riesgo de muerte tras la operación.</td>
                     </tr>
                 </tbody>
-            </table>
+            </table></div>
              <p><strong>Se recomienda que la decisión sobre el tipo de operación se base en la preferencia del paciente</strong>, en consulta con un cirujano vascular, considerando la anatomía y la salud general.</p>
 
             <h4>¿Qué sucede si un aneurisma se rompe?</h4>

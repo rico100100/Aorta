@@ -166,11 +166,16 @@
                 align-items: stretch;
             }
         }
-    </style>
+    main { min-width: 0; width: 100%; }
+        @media screen and (max-width: 600px) {
+            .sticky-nav { flex-wrap: wrap; }
+        }
+</style>
 <link rel="stylesheet" href="../assets/aorta.css">
 </head>
 
 <body class="antialiased">
+<div class="aorta-module-bar"><a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a></div>
 
     <header class="sticky-nav px-4 py-3 flex items-center justify-between gap-4">
         <div class="flex items-center gap-4">
@@ -279,7 +284,7 @@
             </nav>
         </aside>
 
-        <main class="flex-1 px-4 md:px-12 py-8 max-w-4xl mx-auto">
+        <main class="flex-1 min-w-0 w-full px-4 md:px-12 py-8 max-w-4xl mx-auto">
             <div class="mb-12 text-center">
                 <h1 class="text-4xl md:text-5xl font-black mb-4 leading-tight">ESVS 2020 Guía sobre Infecciones
                     Protésicas</h1>

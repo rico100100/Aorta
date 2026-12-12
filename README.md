@@ -16,10 +16,35 @@ Aorta reúne guías clínicas, herramientas de cálculo, material de consulta y 
 
 El [manual de TestAPP](testapp/README.md) explica cómo cargar preguntas, configurar sesiones y revisar los resultados.
 
-## Estructura y publicación
+## Estructura del repositorio
 
-- [`index.html`](index.html) contiene el catálogo y su buscador.
-- Cada recurso tiene una carpeta con su propio `index.html` y los archivos que necesita.
-- [`assets/aorta.css`](assets/aorta.css) contiene los estilos compartidos.
+- [`index.html`](index.html) contiene el catálogo, los enlaces y la navegación por categorías. Se puede recorrer con JavaScript desactivado.
+- [`assets/aorta.css`](assets/aorta.css) define la paleta, la tipografía, las tablas y la navegación de retorno. [`assets/catalogo.css`](assets/catalogo.css) y [`assets/catalogo.js`](assets/catalogo.js) dan estilo a las tarjetas y habilitan la búsqueda.
+- Los módulos conservan sus rutas HTML y sus archivos asociados. El catálogo incluye también las páginas HTML con nombres distintos de `index.html`.
 
-GitHub Pages publica el sitio desde la raíz de la rama `main`. Para incorporar un recurso, añade su carpeta y enlaza su `index.html` desde la categoría correspondiente de la portada.
+## Prueba local
+
+Desde la raíz del repositorio, ejecuta:
+
+```bash
+python3 -m http.server 8000
+```
+
+Abre [la portada local](http://localhost:8000/) y comprueba el catálogo con el modo adaptable del navegador a 390 y 1280 px. Abre cada módulo desde su tarjeta, prueba **Volver al catálogo** y revisa sus controles. Prueba también el buscador con y sin tildes y desactiva JavaScript para comprobar que las categorías y los enlaces siguen disponibles.
+
+## Añadir un módulo
+
+1. Guarda el HTML y sus recursos en una carpeta del repositorio. Usa rutas relativas para imágenes, scripts y hojas de estilos.
+2. Enlaza `assets/aorta.css` y añade el enlace **Volver al catálogo** con rutas relativas al HTML. Por ejemplo, en una carpeta de primer nivel:
+
+   ```html
+   <!-- En head -->
+   <link rel="stylesheet" href="../assets/aorta.css">
+   <!-- En body -->
+   <div class="aorta-module-bar">
+     <a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a>
+   </div>
+   ```
+
+3. Añade una tarjeta en la sección correspondiente de [`index.html`](index.html). Enlaza al archivo HTML concreto. Si creas una categoría, actualiza también la navegación.
+4. Prueba el módulo y sus enlaces en ambos anchos. GitHub Pages publica el sitio desde la raíz de la rama `main`.

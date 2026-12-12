@@ -68,7 +68,13 @@
                 /* Larger font on mobile as requested */
             }
         }
-    </style>
+    @media screen {
+            .guide-layout { padding-top: 6.55rem; }
+        }
+        @media screen and (max-width: 767px) {
+            .guide-layout { padding-top: 9.2rem; }
+        }
+</style>
 <link rel="stylesheet" href="../assets/aorta.css">
 </head>
 
@@ -157,6 +163,7 @@
                     data-filter="III">III</button>
             </div>
         </div>
+        <div class="aorta-module-bar"><a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a></div>
     </nav>
 
     <!-- Settings Modal / Dropdown -->
@@ -199,7 +206,7 @@
     </div>
 
     <!-- Main Container -->
-    <div class="flex h-screen pt-16">
+    <div class="flex h-screen pt-16 guide-layout">
         <!-- Sidebar Navigation -->
         <aside id="sidebar"
             class="bg-white dark:bg-gray-900 w-64 flex-shrink-0 border-r border-gray-200 dark:border-gray-800 fixed md:relative z-30 transform -translate-x-full md:translate-x-0 transition-transform duration-300 h-full overflow-y-auto pb-20">

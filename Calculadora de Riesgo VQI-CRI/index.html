@@ -59,7 +59,7 @@
 
         .checkbox-group {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(min(100%, 350px), 1fr));
             gap: 15px;
         }
 
@@ -156,10 +156,12 @@
             border-top: 1px solid #eee;
             padding-top: 20px;
         }
-    </style>
+    .checkbox-label { box-sizing: border-box; max-width: 100%; }
+</style>
 <link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<div class="aorta-module-bar"><a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a></div>
 
 <div class="container">
     <header>

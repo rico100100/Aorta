@@ -1050,11 +1050,18 @@
             #content figcaption, #content .table-caption { font-weight: 700; text-align: center; margin-top: 6px; margin-bottom: 6px; color: #111; }
             #content .table-footnote, #content .figure-footnote { font-size: 12px; color: #333; opacity: 0.95; margin-top: 6px; }
         }
-    </style>
+    @media screen and (max-width: 800px) {
+            #top-nav { flex-wrap: wrap; gap: 0.5rem; }
+            #top-nav .nav-left, #top-nav .nav-right { min-width: 0; max-width: 100%; }
+            #top-nav .nav-right { flex-wrap: wrap; }
+            #top-nav select, #top-nav input { max-width: 100%; }
+        }
+</style>
     <title>ESVS 2026 · Guía de infección protésica vascular</title>
     <link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body data-theme="Claro (Default)" class="size-medium style-classic">
+<div class="aorta-module-bar"><a href="../index.html"><span aria-hidden="true">←</span> Volver al catálogo</a></div>
     <div id="top-nav">
         <div class="nav-left">
             <button id="toggle-btn" class="filter-btn" title="Menú">☰</button>
