@@ -75,17 +75,17 @@
         body[data-theme="Tonos Azules"] {
             --bg-body: #eff6ff;
             --bg-content: #ffffff;
-            --bg-sidebar: #f0f9ff;
-            --text-main: #1e3a8a;
-            --text-headers: #2563eb;
+            --bg-sidebar: var(--aorta-soft);
+            --text-main: var(--aorta-navy);
+            --text-headers: var(--aorta-accent);
             --border-color: #bfdbfe;
             
-            --c-neu-bg: #f0f9ff; --c-neu-txt: #1e40af; --c-neu-bd: #93c5fd;
+            --c-neu-bg: var(--aorta-soft); --c-neu-txt: #1e40af; --c-neu-bd: #93c5fd;
             --c-suc-bg: #f0fdfa; --c-suc-txt: #134e4a; --c-suc-bd: #14b8a6;
             --c-war-bg: #fefce8; --c-war-txt: #713f12; --c-war-bd: #eab308;
             --c-org-bg: #fff7ed; --c-org-txt: #7c2d12; --c-org-bd: #f97316;
             --c-dan-bg: #fef2f2; --c-dan-txt: #991b1b; --c-dan-bd: #ef4444;
-            --c-oth-bg: #eff6ff; --c-oth-txt: #1d4ed8; --c-oth-bd: #60a5fa;
+            --c-oth-bg: #eff6ff; --c-oth-txt: var(--aorta-accent-hover); --c-oth-bd: #60a5fa;
         }
         
         body[data-theme="Morado"] {
@@ -149,7 +149,7 @@
             --c-war-bg: #fefce8; --c-war-txt: #713f12; --c-war-bd: #eab308;
             --c-org-bg: #ffedd5; --c-org-txt: #7c2d12; --c-org-bd: #f97316;
             --c-dan-bg: #fee2e2; --c-dan-txt: #7f1d1d; --c-dan-bd: #ef4444;
-            --c-oth-bg: #eff6ff; --c-oth-txt: #1e3a8a; --c-oth-bd: #3b82f6;
+            --c-oth-bg: #eff6ff; --c-oth-txt: var(--aorta-navy); --c-oth-bd: #3b82f6;
         }
         
 
@@ -378,7 +378,7 @@
         .style-modern-blue table { border: 1px solid #bfdbfe; }
         .style-modern-blue th { background: #1e40af; color: white; border-bottom: none; }
         .style-modern-blue tr:nth-child(even) { background: #eff6ff; }
-        .style-modern-blue td { border-bottom: 1px solid #bfdbfe; color: #1e3a8a; }
+        .style-modern-blue td { border-bottom: 1px solid #bfdbfe; color: var(--aorta-navy); }
 
         .style-clean-gray table { border: none; }
 
@@ -505,6 +505,7 @@
             margin-left: -4px; /* Compensate border */
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body data-theme="Claro (Default)" class="size-medium">
     <div id="top-nav">

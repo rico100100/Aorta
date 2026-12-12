@@ -743,17 +743,17 @@ select.form-control {
   /* Colores vasculares específicos */
   --vascular-red: #8B0000;
   --vascular-red-light: #B22222;
-  --vascular-blue: #1E3A8A;
-  --vascular-blue-light: #2563EB;
+  --vascular-blue: var(--aorta-navy);
+  --vascular-blue-light: var(--aorta-accent);
   --medical-white: #FFFFFF;
-  --medical-gray: #F8F9FA;
+  --medical-gray: var(--aorta-bg);
   --arterial-red: #DC2626;
-  --venous-blue: #1D4ED8;
+  --venous-blue: var(--aorta-accent-hover);
   
   /* Gradientes vasculares */
   --gradient-arterial: linear-gradient(135deg, var(--vascular-red) 0%, var(--vascular-red-light) 100%);
   --gradient-venous: linear-gradient(135deg, var(--vascular-blue) 0%, var(--vascular-blue-light) 100%);
-  --gradient-hero: linear-gradient(135deg, var(--vascular-red) 0%, var(--vascular-blue) 100%);
+  --gradient-hero: linear-gradient(135deg, var(--aorta-navy), var(--aorta-accent));
 }
 
 /* Base styles mejorados */

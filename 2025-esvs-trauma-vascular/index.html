@@ -6,13 +6,13 @@
     <title>Guía ESVS 2025: Manejo del Trauma Vascular</title>
     <style>
         :root {
-            --color-primary: #1e3a8a; /* Azul profesional */
+            --color-primary: var(--aorta-navy); /* Azul profesional */
             --color-secondary: #dc2626; /* Rojo de trauma */
             --color-bg-light: #f3f4f6; /* Fondo claro */
             --color-text-dark: #1f2937; /* Texto oscuro */
             --color-card-bg: #ffffff; /* Fondo de tarjeta */
             --color-border-card: #e5e7eb; /* Borde de tarjeta */
-            --color-hover: #e0e7ff; /* Hover azul claro */
+            --color-hover: var(--aorta-soft); /* Hover azul claro */
         }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -116,7 +116,7 @@
             transition: background-color 0.3s ease;
         }
         .area-header:hover {
-            background-color: #0b1c55;
+            background-color: var(--aorta-navy);
         }
         .area-header .arrow {
             font-size: 1.5rem;
@@ -199,7 +199,7 @@
             transition: background-color 0.3s ease;
         }
         .dropbtn:hover, .dropbtn:focus {
-            background-color: #0b1c55;
+            background-color: var(--aorta-navy);
         }
         .dropdown-content {
             display: none;
@@ -250,6 +250,7 @@
             background-color: #1f2937;
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 

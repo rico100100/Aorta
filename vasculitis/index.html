@@ -4,21 +4,24 @@
   <meta charset="UTF-8">
   <title>Tabla Completa de Vasculitis y Vasculopatías</title>
   <style>
-    body { font-family: 'Segoe UI', sans-serif; background-color: #f0f8ff; margin: 40px; color: #003366; }
-    h1, h2 { color: #004080; text-align: center; }
+    body { font-family: 'Segoe UI', sans-serif; background-color: var(--aorta-bg); margin: 40px; color: var(--aorta-navy); }
+    h1, h2 { color: var(--aorta-navy); text-align: center; }
     table { width: 95%; margin: 20px auto; border-collapse: collapse; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
-    th, td { padding: 12px; border: 1px solid #cce0f5; vertical-align: top; }
-    thead { background-color: #007acc; color: white; }
-    tbody tr:nth-child(even) { background-color: #e6f2ff; }
-    tbody tr:hover { background-color: #d0e7ff; }
+    th, td { padding: 12px; border: 1px solid var(--aorta-border); vertical-align: top; }
+    thead { background-color: var(--aorta-accent); color: white; }
+    tbody tr:nth-child(even) { background-color: var(--aorta-soft); }
+    tbody tr:hover { background-color: var(--aorta-hover); }
     .bibliografia { margin: 40px 3%; font-size: 0.9em; color: #444; }
-    .subtitulo { color: #004080; font-weight: bold; margin: 30px 3% 10px; }
+    .subtitulo { color: var(--aorta-navy); font-weight: bold; margin: 30px 3% 10px; }
   </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<main class="aorta-article">
 
 <h1>Resumen Detallado de Vasculitis y Vasculopatías Asociadas</h1>
 
+<div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
 <table>
   <thead>
     <tr>
@@ -90,6 +93,7 @@
     </tr>
   </tbody>
 </table>
+</div>
 
 <h2 class="subtitulo">Bibliografía (APA 7)</h2>
 <div class="bibliografia">
@@ -104,5 +108,6 @@
   </ul>
 </div>
 
+</main>
 </body>
 </html>

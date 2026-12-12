@@ -30,12 +30,12 @@
     }
 
     :root {
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+      --primary: var(--aorta-accent);
+      --primary-hover: var(--aorta-accent-hover);
+      --bg-gradient: linear-gradient(135deg, var(--aorta-bg) 0%, #f1f5f9 100%);
       --surface: rgba(255, 255, 255, 0.9);
       --surface-border: rgba(255, 255, 255, 0.5);
-      --surface-alt: #f8fafc;
+      --surface-alt: var(--aorta-bg);
       --text-main: #1e293b;
       --text-muted: #64748b;
       --success: #10b981;
@@ -54,7 +54,7 @@
       --surface: rgba(30, 41, 59, 0.95);
       --surface-border: rgba(255, 255, 255, 0.15);
       --surface-alt: #1e293b;
-      --text-main: #f8fafc;
+      --text-main: var(--aorta-bg);
       --text-muted: #cbd5e1;
       --glass: blur(20px);
     }
@@ -65,7 +65,7 @@
       --surface: rgba(30, 27, 75, 0.95);
       --surface-border: rgba(165, 180, 252, 0.2);
       --surface-alt: #1e1b4b;
-      --text-main: #f8fafc;
+      --text-main: var(--aorta-bg);
       --text-muted: #c7d2fe;
       --glass: blur(20px);
     }
@@ -788,7 +788,7 @@
     .summary-question {
       font-size: 1.2em;
       font-weight: bold;
-      color: #004080;
+      color: var(--aorta-navy);
       margin-bottom: 0.5em;
     }
 
@@ -1450,7 +1450,7 @@
     }
 
     .creator-q-item {
-      background: #f8fafc;
+      background: var(--aorta-bg);
       padding: 1rem;
       border-radius: 8px;
       margin-bottom: 0.5rem;
@@ -1490,7 +1490,7 @@
     /* --- ESTILOS BANNERS PROFESIONALES --- */
     .top-banner {
       width: 100%;
-      background: linear-gradient(90deg, #1e3a8a 0%, #2563eb 100%);
+      background: linear-gradient(90deg, var(--aorta-navy) 0%, var(--aorta-accent) 100%);
       color: white;
       padding: 1rem 2rem;
       display: flex;
@@ -1635,6 +1635,7 @@
     }
   </style>
 
+<link rel="stylesheet" href="assets/aorta.css">
 </head>
 
 <body>

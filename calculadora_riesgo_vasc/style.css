@@ -741,12 +741,12 @@ select.form-control {
 /* Professional Blue Color Palette Override */
 :root {
   /* Professional Blue Palette */
-  --color-primary-blue: #2C5AA0;
-  --color-secondary-blue: #4A90E2;
-  --color-light-blue: #E8F4FD;
-  --color-very-light-blue: #F5FAFF;
-  --color-dark-blue: #1E3A5F;
-  --color-medium-blue: #3B7DD8;
+  --color-primary-blue: var(--aorta-accent);
+  --color-secondary-blue: var(--aorta-accent);
+  --color-light-blue: var(--aorta-soft);
+  --color-very-light-blue: var(--aorta-soft);
+  --color-dark-blue: var(--aorta-navy);
+  --color-medium-blue: var(--aorta-accent);
   --color-accent-blue: #6BB6FF;
   
   /* Override design system colors with blue palette */

@@ -12,14 +12,14 @@
             color: #333;
         }
         h1, h2, h3 {
-            color: #005A9C; /* Professional Blue */
+            color: var(--aorta-accent); /* Professional Blue */
         }
         h1 {
-            border-bottom: 2px solid #005A9C;
+            border-bottom: 2px solid var(--aorta-accent);
             padding-bottom: 10px;
         }
         h2 {
-            border-bottom: 1px solid #0078D4; /* Lighter Blue */
+            border-bottom: 1px solid var(--aorta-accent); /* Lighter Blue */
             padding-bottom: 5px;
         }
         table {
@@ -35,8 +35,8 @@
             text-align: left;
         }
         th {
-            background-color: #E6F0F8; /* Light Blue Background for headers */
-            color: #005A9C;
+            background-color: var(--aorta-soft); /* Light Blue Background for headers */
+            color: var(--aorta-accent);
         }
         .citation {
             font-size: 0.9em;
@@ -45,7 +45,7 @@
         .bibliography {
             margin-top: 40px;
             padding-top: 20px;
-            border-top: 2px solid #005A9C;
+            border-top: 2px solid var(--aorta-accent);
         }
         .bib-item {
             margin-bottom: 15px;
@@ -65,8 +65,10 @@
             color: #555;
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<main class="aorta-article">
 
     <h1>Análisis Exhaustivo de la Infección de Endoprótesis Aórtica Abdominal</h1>
 
@@ -125,7 +127,8 @@
     <br/>
 
     <!-- Fuente: Dominguez-Cainzos et al., 2023 -->
-    <table title="Tabla 2. Criterios MAGIC.">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table title="Tabla 2. Criterios MAGIC.">
         <caption><strong>Tabla 2. Criterios MAGIC</strong></caption>
         <thead>
             <tr>
@@ -176,6 +179,7 @@
             </tr>
         </tfoot>
     </table>
+</div>
     
     <br/>
 
@@ -237,7 +241,8 @@
     <br/>
 
     <!-- Fuente: Kennedy et al., 2022 -->
-    <table title="Tabla 3. Resumen de series de casos que reportaron resultados de drenaje percutáneo para el manejo de IGA.">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table title="Tabla 3. Resumen de series de casos que reportaron resultados de drenaje percutáneo para el manejo de IGA.">
         <caption><strong>Tabla 3. Resumen de series de casos que reportaron resultados de drenaje percutáneo para el manejo de Infección de Injerto Aórtico (IGA)</strong></caption>
         <thead>
             <tr>
@@ -280,6 +285,7 @@
             </tr>
         </tbody>
     </table>
+</div>
 
     <br/>
 
@@ -291,7 +297,8 @@
     <br/>
 
     <!-- Fuente: Dominguez-Cainzos et al., 2023 -->
-    <table title="Tabla 3. Tratamiento antibiótico empírico.">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table title="Tabla 3. Tratamiento antibiótico empírico.">
         <caption><strong>Tabla 3. Tratamiento antibiótico empírico</strong></caption>
         <thead>
             <tr>
@@ -327,11 +334,13 @@
             </tr>
         </tfoot>
     </table>
+</div>
     
     <br/>
     
     <!-- Fuente: Dominguez-Cainzos et al., 2023 -->
-    <table title="Tabla 4. Tratamiento antibiótico dirigido (condicionado a la susceptibilidad según antibiograma).">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table title="Tabla 4. Tratamiento antibiótico dirigido (condicionado a la susceptibilidad según antibiograma).">
         <caption><strong>Tabla 4. Tratamiento antibiótico dirigido (condicionado a la susceptibilidad según antibiograma)</strong></caption>
         <thead>
             <tr>
@@ -404,6 +413,7 @@
             </tr>
         </tfoot>
     </table>
+</div>
 
     <br/>
 
@@ -427,7 +437,8 @@
     <br/>
 
     <!-- Fuente: Bozzani et al., 2023 -->
-    <table title="Tabla 2. Características de cuatro pacientes COVID-19 positivos con aumento súbito del diámetro y ruptura del aneurisma de la aorta abdominal.">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table title="Tabla 2. Características de cuatro pacientes COVID-19 positivos con aumento súbito del diámetro y ruptura del aneurisma de la aorta abdominal.">
         <caption><strong>Tabla 2. Características de cuatro pacientes COVID-19 positivos con aumento súbito del diámetro y ruptura del aneurisma de la aorta abdominal</strong></caption>
         <thead>
             <tr>
@@ -489,6 +500,7 @@
             </tr>
         </tfoot>
     </table>
+</div>
     
     <br/>
     
@@ -525,5 +537,6 @@
         <p class="bib-item">Kennedy, S. A., Kennedy, M. K., Lindsay, T. F., Byrne, J., Jaberi, A., Gold, W. L., Tan, K. T., & Mafeld, S. (2022). Percutaneous drainage for aortic graft infection post-aneurysm repair: A viable option? <em>Vascular and Endovascular Surgery, 56</em>(4), 369–375. <a href="https://doi.org/10.1177/15385744221075136">https://doi.org/10.1177/15385744221075136</a></p>
     </div>
 
+</main>
 </body>
 </html>

@@ -39,7 +39,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 92px; }
   border-radius: 12px; box-shadow: 0 8px 24px rgba(10,102,194,.06);
   padding: 12px; z-index: 900;
 }
-#side-menu .side-title { font-weight: 700; color: #0b3d66; margin-bottom: 8px; }
+#side-menu .side-title { font-weight: 700; color: var(--aorta-navy); margin-bottom: 8px; }
 #side-menu ul { list-style: none; padding-left: 0; margin: 0; }
 #side-menu li { margin: 4px 0; }
 #side-menu a { display: block; text-decoration: none; padding: 6px 8px; border-radius: 6px; color: var(--ink); }
@@ -168,7 +168,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
   padding: 12px 12px 8px 12px;
   z-index: 900;
 }
-#side-menu .side-title { font-weight: 700; color: #0b3d66; margin-bottom: 8px; }
+#side-menu .side-title { font-weight: 700; color: var(--aorta-navy); margin-bottom: 8px; }
 #side-menu ul { list-style: none; padding-left: 0; margin: 0; }
 #side-menu li { margin: 4px 0; }
 #side-menu a { display: block; text-decoration: none; padding: 6px 8px; border-radius: 6px; color: var(--ink); }
@@ -182,9 +182,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
 }
 
     :root {
-      --bg: #f6f8fb; --surface: #ffffff; --ink: #1f2a33; --muted: #5a6b75;
-      --primary: #0a66c2; --primary-600: #0a57a8; --border: #dfe8f0;
-      --soft-1: #f1f6fb; --soft-2: #eef5ff; --soft-3: #f9fbfe;
+      --bg: var(--aorta-bg); --surface: #ffffff; --ink: #1f2a33; --muted: #5a6b75;
+      --primary: var(--aorta-accent); --primary-600: var(--aorta-accent-hover); --border: var(--aorta-border);
+      --soft-1: var(--aorta-soft); --soft-2: var(--aorta-soft); --soft-3: #f9fbfe;
       /* Recomendaciones (mantener colores) */
       --rec-i-bg:#e6f7e9; --rec-i-bd:#28a745;
       --rec-iia-bg:#fff9e6; --rec-iia-bd:#ffc107;
@@ -194,17 +194,17 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     html,body{height:100%;}
     body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter","Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;font-size:16px;}
     .pro-container{max-width:1200px;margin:20px auto;padding:24px;background:var(--surface);border:1px solid var(--border);border-radius:10px;box-shadow:0 8px 24px rgba(10,102,194,.06);}
-    h1,h2,h3,h4,h5,h6{font-family:"Source Serif Pro",Georgia,serif;color:#0b3d66;margin:1.4rem 0 .6rem;line-height:1.25;}
+    h1,h2,h3,h4,h5,h6{font-family:"Source Serif Pro",Georgia,serif;color:var(--aorta-navy);margin:1.4rem 0 .6rem;line-height:1.25;}
     h1{font-size:2.15rem;text-align:center}
     h2{font-size:1.55rem;border-bottom:2px solid var(--border);padding-bottom:.3rem}
-    h3{font-size:1.25rem;color:#0b5ea9}
-    h4{font-size:1.1rem;color:#0a66c2}
+    h3{font-size:1.25rem;color:var(--aorta-accent)}
+    h4{font-size:1.1rem;color:var(--aorta-accent)}
     p,li{font-size:1rem} em{color:var(--muted)} strong{font-weight:700}
     table{width:100%;border-collapse:collapse;margin:1.25rem 0}
-    thead th{text-align:left;padding:.75rem .75rem;background:#0b5ea9;color:#fff;font-weight:700;border-bottom:2px solid #084a85}
+    thead th{text-align:left;padding:.75rem .75rem;background:var(--aorta-accent);color:#fff;font-weight:700;border-bottom:2px solid var(--aorta-navy)}
     tbody td{padding:.65rem .75rem;border-bottom:1px solid var(--border)}
     tbody tr:nth-child(even){background:var(--soft-2)}
-    tbody tr:hover{background:#e8f2ff}
+    tbody tr:hover{background:var(--aorta-soft)}
     img{max-width:100%;height:auto}
     figure,.figure-container{margin:1.25rem 0;padding:1rem;border:1px solid var(--border);background:var(--soft-3);border-radius:.5rem}
     figcaption{font-style:italic;color:var(--muted);font-size:.95rem;text-align:center}
@@ -235,6 +235,7 @@ html { scroll-behavior: smooth; scroll-padding-top: 88px; }
     });
   });
   </script>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
   <div class="pro-container">

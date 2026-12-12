@@ -10,7 +10,7 @@
             line-height: 1.6;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f9;
+            background-color: var(--aorta-bg);
             color: #333;
         }
         .container {
@@ -25,15 +25,15 @@
             border-radius: 8px;
         }
         h1, h2, h3 {
-            color: #0056b3;
+            color: var(--aorta-accent);
         }
         h1 {
             text-align: center;
-            border-bottom: 3px solid #0056b3;
+            border-bottom: 3px solid var(--aorta-accent);
             padding-bottom: 10px;
         }
         h2 {
-            border-bottom: 2px solid #007bff;
+            border-bottom: 2px solid var(--aorta-accent);
             padding-bottom: 5px;
             margin-top: 40px;
         }
@@ -49,7 +49,7 @@
             border-bottom: 1px solid #ddd;
         }
         thead th {
-            background-color: #007bff;
+            background-color: var(--aorta-accent);
             color: white;
         }
         tbody tr:nth-child(even) {
@@ -88,7 +88,7 @@
         }
         .citation {
             font-weight: bold;
-            color: #0056b3;
+            color: var(--aorta-accent);
         }
         #toTopBtn {
             display: none;
@@ -98,7 +98,7 @@
             z-index: 99;
             border: none;
             outline: none;
-            background-color: #007bff;
+            background-color: var(--aorta-accent);
             color: white;
             cursor: pointer;
             padding: 15px;
@@ -106,15 +106,16 @@
             font-size: 18px;
         }
         #toTopBtn:hover {
-            background-color: #0056b3;
+            background-color: var(--aorta-accent);
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 
     <button onclick="topFunction()" id="toTopBtn" title="Ir arriba">↑</button>
 
-    <div class="container">
+    <div class="container aorta-article">
         <h1>Hipertensión Intraabdominal (HIA) y Síndrome Compartimental Abdominal (SCA): Definiciones y Guías de Práctica Clínica Actualizadas</h1>
         <p>Este documento resume las definiciones de consenso y las guías de práctica clínica actualizadas de la <b>World Society of the Abdominal Compartment Syndrome (WSACS)</b>, publicadas en 2013. El objetivo fue revisar la literatura reciente y actualizar las declaraciones de 2006 y 2007, utilizando el sistema <b>GRADE</b> (Clasificación de Recomendaciones, Valoración, Desarrollo y Evaluación) para calificar la calidad de la evidencia y la fuerza de las recomendaciones.</p>
 
@@ -125,7 +126,8 @@
 
         <h3>Definiciones de Consenso 2013 (Adultos)</h3>
         <p>La WSACS retuvo varias definiciones clave de 2006 e introdujo nuevos conceptos para mejorar la comprensión y el manejo de estas condiciones.</p>
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <caption>Tabla 1: Definiciones de Consenso Finales 2013 de la WSACS</caption>
             <thead>
                 <tr>
@@ -153,10 +155,12 @@
                 <tr><td>15</td><td>La <b>lateralización de la pared abdominal</b> es el fenómeno donde la musculatura y la fascia de la pared abdominal se desplazan lateralmente desde la línea media con el tiempo.</td></tr>
             </tbody>
         </table>
+</div>
 
         <h3>Factores de Riesgo para HIA y SCA</h3>
         <p>Se identificaron múltiples factores de riesgo basados en evidencia y juicio clínico.</p>
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <caption>Tabla 2: Factores de Riesgo para HIA y SCA</caption>
             <thead>
                 <tr>
@@ -172,10 +176,12 @@
                 <tr><td><strong>Otros/misceláneos</strong></td><td>Edad, ventilación mecánica, obesidad, PEEP > 10 cmH₂O.</td></tr>
             </tbody>
         </table>
+</div>
 
         <h3>Clasificación de la Complejidad del Abdomen Abierto</h3>
         <p>Para estandarizar la comparación de pacientes, se propuso un sistema de clasificación para el abdomen abierto.</p>
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <caption>Tabla 3: Esquema de Clasificación para la Complejidad del Abdomen Abierto</caption>
             <thead>
                 <tr><th>Grado</th><th>Descripción</th></tr>
@@ -187,10 +193,12 @@
                 <tr><td><strong>4. Fístula enteroatmosférica establecida</strong></td><td>Abdomen congelado con fístula establecida.</td></tr>
             </tbody>
         </table>
+</div>
 
         <h3>Definiciones Pediátricas Adaptadas</h3>
         <p>Un subcomité pediátrico evaluó las definiciones de adultos, aceptando la mayoría y proponiendo cuatro definiciones específicas para niños.</p>
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <caption>Tabla 4: Definiciones Pediátricas de Consenso Adaptadas 2013</caption>
             <thead>
                 <tr><th>Definición Específica Pediátrica</th></tr>
@@ -202,6 +210,7 @@
                 <tr><td><b>HIA en niños:</b> Elevación patológica sostenida o repetida de la PIA > 10 mmHg.</td></tr>
             </tbody>
         </table>
+</div>
 
         <h2>Declaraciones de Manejo y Recomendaciones Clínicas</h2>
         <p>A continuación se presentan las recomendaciones y sugerencias de manejo clínico de la WSACS, clasificadas y coloreadas según la fuerza de la recomendación.</p>
@@ -288,7 +297,8 @@
 
         <h2>Guías Pediátricas de Manejo</h2>
         <p>El Subcomité Pediátrico revisó la aplicabilidad de las guías de manejo de adultos para el cuidado de niños.</p>
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <caption>Tabla 6: Opiniones del Subcomité Pediátrico sobre las Recomendaciones de Manejo de la WSACS</caption>
             <thead>
                 <tr>
@@ -317,6 +327,7 @@
                 <tr><td>Esfuerzos para lograr un cierre fascial temprano o durante la misma hospitalización.</td></tr>
             </tbody>
         </table>
+</div>
 
         <h2>Discusión y Conclusión</h2>
         <p>Los autores concluyen que, aunque la HIA y el SCA son comunes y se asocian con malos resultados, la <b>calidad general de la evidencia disponible para guiar las recomendaciones fue generalmente baja</b>. Se necesitan urgentemente ensayos de intervención bien diseñados. El sistema GRADE refleja tanto la calidad de la evidencia como la experiencia colectiva del panel de expertos. Estas guías deben usarse como una orientación para el cuidado clínico y no como medidas de rendimiento punitivas. También se destaca la necesidad de más investigación en poblaciones específicas como pacientes pediátricos, obesos y embarazadas.</p>

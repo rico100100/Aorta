@@ -9,7 +9,7 @@
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             line-height: 1.8;
-            background-color: #f0f4f8;
+            background-color: var(--aorta-bg);
             color: #333;
             margin: 0;
             padding: 20px;
@@ -25,11 +25,11 @@
         }
 
         header {
-            background-color: #003366;
+            background-color: var(--aorta-navy);
             color: #ffffff;
             padding: 40px;
             text-align: center;
-            border-bottom: 5px solid #4a90e2;
+            border-bottom: 5px solid var(--aorta-accent);
         }
 
         header h1 {
@@ -50,8 +50,8 @@
 
         h2 {
             font-size: 2.2em;
-            color: #003366;
-            border-bottom: 3px solid #4a90e2;
+            color: var(--aorta-navy);
+            border-bottom: 3px solid var(--aorta-accent);
             padding-bottom: 10px;
             margin-top: 40px;
             margin-bottom: 20px;
@@ -59,7 +59,7 @@
         
         h3 {
             font-size: 1.6em;
-            color: #005a9c;
+            color: var(--aorta-accent);
             margin-top: 30px;
             margin-bottom: 15px;
         }
@@ -70,8 +70,8 @@
         }
 
         .info-box {
-            background-color: #eaf2f8;
-            border-left: 5px solid #4a90e2;
+            background-color: var(--aorta-soft);
+            border-left: 5px solid var(--aorta-accent);
             padding: 20px;
             margin: 25px 0;
             border-radius: 0 8px 8px 0;
@@ -79,7 +79,7 @@
 
         .info-box h3 {
             margin-top: 0;
-            color: #003366;
+            color: var(--aorta-navy);
         }
 
         table.styled-table {
@@ -93,7 +93,7 @@
         }
 
         .styled-table thead tr {
-            background-color: #003366;
+            background-color: var(--aorta-navy);
             color: #ffffff;
             text-align: left;
         }
@@ -112,7 +112,7 @@
         }
 
         .styled-table tbody tr:last-of-type {
-            border-bottom: 2px solid #003366;
+            border-bottom: 2px solid var(--aorta-navy);
         }
 
         .bibliography, .footnotes {
@@ -132,7 +132,7 @@
         }
 
         a {
-            color: #4a90e2;
+            color: var(--aorta-accent);
             text-decoration: none;
         }
 
@@ -155,7 +155,7 @@
         }
         
         .collapsible-header {
-            background-color: #005a9c;
+            background-color: var(--aorta-accent);
             color: white;
             cursor: pointer;
             padding: 18px;
@@ -171,7 +171,7 @@
         }
 
         .collapsible-header:hover {
-            background-color: #003366;
+            background-color: var(--aorta-navy);
         }
         
         .collapsible-header.active {
@@ -213,7 +213,7 @@
         }
 
         .zoom-controls button {
-            background-color: #005a9c;
+            background-color: var(--aorta-accent);
             color: white;
             border: none;
             border-radius: 5px;
@@ -223,7 +223,7 @@
             margin: 0 5px;
         }
          .zoom-controls button:hover {
-            background-color: #003366;
+            background-color: var(--aorta-navy);
         }
         
         .mermaid-container {
@@ -241,6 +241,7 @@
         }
 
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 

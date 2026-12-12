@@ -13,11 +13,11 @@
             box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
             border-radius: 12px;
             overflow: hidden;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, var(--aorta-accent) 0%, var(--aorta-navy) 100%);
         }
         
         .tabla-profesional caption {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            background: linear-gradient(135deg, var(--aorta-navy) 0%, var(--aorta-navy) 100%);
             color: white;
             font-size: 1.4em;
             font-weight: 700;
@@ -28,7 +28,7 @@
         }
         
         .tabla-profesional thead th {
-            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            background: linear-gradient(135deg, var(--aorta-accent) 0%, var(--aorta-accent-hover) 100%);
             color: white;
             font-weight: 600;
             padding: 18px 15px;
@@ -36,7 +36,7 @@
             font-size: 1.1em;
             text-transform: uppercase;
             letter-spacing: 0.8px;
-            border-bottom: 3px solid #2c3e50;
+            border-bottom: 3px solid var(--aorta-navy);
             position: relative;
         }
         
@@ -55,7 +55,7 @@
         }
         
         .tabla-profesional tbody tr:nth-child(odd) {
-            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            background: linear-gradient(135deg, var(--aorta-bg) 0%, #e9ecef 100%);
         }
         
         .tabla-profesional tbody tr:nth-child(even) {
@@ -63,7 +63,7 @@
         }
         
         .tabla-profesional tbody tr:hover {
-            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            background: linear-gradient(135deg, var(--aorta-soft) 0%, var(--aorta-hover) 100%);
             transform: translateY(-2px);
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
         }
@@ -71,14 +71,14 @@
         .tabla-profesional td {
             padding: 16px 15px;
             text-align: center;
-            border-bottom: 1px solid #dee2e6;
+            border-bottom: 1px solid var(--aorta-border);
             vertical-align: middle;
             position: relative;
         }
         
         .tabla-profesional .col-aplicabilidad {
             font-weight: 700;
-            color: #2c3e50;
+            color: var(--aorta-navy);
             background: linear-gradient(135deg, #ecf0f1 0%, #d5dbdb 100%);
             font-size: 0.95em;
             text-align: left;
@@ -87,20 +87,20 @@
         
         .tabla-profesional .col-rango {
             font-weight: 500;
-            color: #34495e;
+            color: var(--aorta-navy);
             font-size: 0.9em;
         }
         
         .tabla-profesional .col-dispositivos {
             font-size: 0.85em;
-            color: #2c3e50;
+            color: var(--aorta-navy);
             line-height: 1.4;
             text-align: left;
             padding-left: 15px;
         }
         
         .tabla-profesional .leyenda-comentario {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            background: linear-gradient(135deg, var(--aorta-navy) 0%, var(--aorta-navy) 100%);
             color: white;
             padding: 20px;
             font-size: 0.9em;
@@ -110,7 +110,7 @@
         
         .dispositivo-highlight {
             display: inline-block;
-            background: linear-gradient(135deg, #3498db, #2980b9);
+            background: linear-gradient(135deg, var(--aorta-accent), var(--aorta-accent-hover));
             color: white;
             padding: 2px 6px;
             border-radius: 4px;
@@ -141,9 +141,12 @@
             }
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
-    <table class="tabla-profesional">
+<main class="aorta-article">
+    <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-profesional">
         <caption>
             Tabla 13. Rango de requisitos anatómicos según las Instrucciones de Uso de endoprótesis disponibles actualmente
         </caption>
@@ -287,5 +290,7 @@
             </tr>
         </tfoot>
     </table>
+</div>
+</main>
 </body>
 </html>

@@ -6,11 +6,11 @@
     <title>ESVS 2025 | Guía de Práctica Clínica sobre aTEVAR</title>
     <style>
         :root {
-            --primary-color: #0d6efd; /* Un azul profesional */
+            --primary-color: var(--aorta-accent); /* Un azul profesional */
             --secondary-color: #6c757d; /* Gris secundario */
-            --light-bg: #f8f9fa;
+            --light-bg: var(--aorta-bg);
             --white-bg: #ffffff;
-            --border-color: #dee2e6;
+            --border-color: var(--aorta-border);
             --text-color: #212529;
             --text-muted: #6c757d;
             --border-radius: 12px;
@@ -248,7 +248,7 @@
         }
         
         .calc-button.calculate:hover {
-            background-color: #0b5ed7;
+            background-color: var(--aorta-accent-hover);
         }
         
         .calc-button.reset {
@@ -356,6 +356,7 @@
         }
 
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 

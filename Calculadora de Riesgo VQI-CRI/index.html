@@ -7,9 +7,9 @@
     <style>
         /* Estilos Generales y de Diseño (CSS Profesional) */
         :root {
-            --primary-color: #005b96; /* Azul médico profesional */
-            --secondary-color: #b3cde0;
-            --bg-light: #f4f7f9;
+            --primary-color: var(--aorta-accent); /* Azul médico profesional */
+            --secondary-color: var(--aorta-hover);
+            --bg-light: var(--aorta-bg);
             --text-dark: #333;
             --risk-low-bg: #d4edda; --risk-low-text: #155724;
             --risk-mod-bg: #fff3cd; --risk-mod-text: #856404;
@@ -115,7 +115,7 @@
         }
 
         .btn-calculate:hover {
-            background-color: #004475;
+            background-color: var(--aorta-navy);
         }
 
         /* Sección de Resultados */
@@ -157,6 +157,7 @@
             padding-top: 20px;
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 

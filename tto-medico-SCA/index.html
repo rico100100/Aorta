@@ -9,7 +9,7 @@
         
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background: linear-gradient(135deg, var(--aorta-accent) 0%, var(--aorta-navy) 100%);
             padding: 20px;
             margin: 0;
         }
@@ -24,7 +24,7 @@
         }
         
         .table-header {
-            background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            background: linear-gradient(135deg, var(--aorta-navy) 0%, var(--aorta-navy) 100%);
             color: white;
             padding: 24px;
             text-align: center;
@@ -44,7 +44,7 @@
         }
         
         th {
-            background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);
+            background: linear-gradient(135deg, var(--aorta-accent) 0%, var(--aorta-accent-hover) 100%);
             color: white;
             padding: 16px 20px;
             text-align: center;
@@ -55,7 +55,7 @@
         }
         
         tr:nth-child(even) {
-            background: linear-gradient(135deg, #f8f9ff 0%, #f1f4ff 100%);
+            background: linear-gradient(135deg, var(--aorta-soft) 0%, var(--aorta-soft) 100%);
         }
         
         tr:nth-child(odd) {
@@ -63,7 +63,7 @@
         }
         
         tr:hover {
-            background: linear-gradient(135deg, #e3f2fd 0%, #e8f4f8 100%);
+            background: linear-gradient(135deg, var(--aorta-soft) 0%, #e8f4f8 100%);
             transform: scale(1.01);
             transition: all 0.3s ease;
         }
@@ -72,7 +72,7 @@
             padding: 18px 20px;
             text-align: center;
             vertical-align: top;
-            border-bottom: 1px solid #e0e8f0;
+            border-bottom: 1px solid var(--aorta-border);
         }
         
         .categoria {
@@ -87,7 +87,7 @@
         .tratamiento {
             line-height: 1.6;
             font-weight: 400;
-            color: #2c3e50;
+            color: var(--aorta-navy);
         }
         
         .tratamiento strong {
@@ -135,14 +135,17 @@
             }
         }
     </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<main class="aorta-article">
     <div class="table-container">
         <div class="table-header">
             <h2>Tabla 18. Resumen de opciones de tratamiento médico para la hipertensión intraabdominal y el síndrome compartimental abdominal</h2>
         </div>
         
-        <table>
+        <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table>
             <thead>
                 <tr>
                     <th style="width: 30%;">Categoría de Tratamiento</th>
@@ -183,6 +186,7 @@
                 </tr>
             </tbody>
         </table>
+</div>
         
         <div class="comentario">
             <strong>Interpretación de los datos:</strong> Esta tabla proporciona un enfoque sistemático para el manejo médico de la HIA/SCA, organizando las intervenciones según su mecanismo de acción. El objetivo es abordar las causas subyacentes (aumento del volumen intraabdominal, disminución de la compliance de la pared abdominal) y mitigar las consecuencias fisiopatológicas (compromiso de la perfusión orgánica). La implementación temprana y combinada de estas estrategias puede prevenir la progresión hacia el síndrome compartimental abdominal completo, que requiere descompresión quirúrgica urgente.
@@ -192,5 +196,6 @@
             <strong>Evidencia reciente (2020-2025):</strong> Los estudios actuales confirman la efectividad del bloqueo neuromuscular en las primeras 48 horas, el beneficio de cristaloides balanceados sobre solución salina, y la importancia de mantener una presión de perfusión abdominal ≥ 60 mmHg. Las guías WSACS 2021 y ESVS 2024 respaldan estas recomendaciones con nivel de evidencia moderado a alto.
         </div>
     </div>
+</main>
 </body>
 </html>

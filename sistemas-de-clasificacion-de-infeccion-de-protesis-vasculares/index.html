@@ -5,8 +5,8 @@
   <title>Sistemas de Clasificación de Infección de Prótesis Vasculares</title>
   <style>
     :root {
-      --primary-color: #1a73e8;
-      --background-color: #f5f9ff;
+      --primary-color: var(--aorta-accent);
+      --background-color: var(--aorta-bg);
       --text-color: #202124;
       --border-radius: 8px;
       --font-family: "Helvetica Neue", Arial, sans-serif;
@@ -38,14 +38,17 @@
     }
     a.enlace:hover { text-decoration: underline; }
   </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
+<main class="aorta-article">
 
   <h1>Sistemas de Clasificación de Infección de Prótesis Vasculares</h1>
   <p>Este recurso académico profundiza en los principales sistemas de clasificación de infección de prótesis vasculares: Szilagyi, Samson/Samson, Bunt, Bandík y Brissonnière.</p>
   
   <h2>1. Clasificación Szilagyi*</h2>
-  <table class="tabla-clasificacion">
+  <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-clasificacion">
     <thead>
       <tr><th>Grado</th><th>Definición</th></tr>
     </thead>
@@ -55,9 +58,11 @@
       <tr><td>III</td><td>Infección profunda con compromiso de la prótesis</td></tr>
     </tbody>
   </table>
+</div>
 
   <h2>2. Clasificación Samson (modificación Szilagyi)*</h2>
-  <table class="tabla-clasificacion">
+  <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-clasificacion">
     <thead>
       <tr><th>Grupo</th><th>Definición</th></tr>
     </thead>
@@ -69,9 +74,11 @@
       <tr><td>5</td><td>Anastomosis involucrada con bacteriemia y/o sangrado al diagnóstico</td></tr>
     </tbody>
   </table>
+</div>
 
   <h2>3. Clasificación Bunt (extensión de la infección del injerto)*</h2>
-  <table class="tabla-clasificacion">
+  <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-clasificacion">
     <thead>
       <tr><th>Código</th><th>Definición</th></tr>
     </thead>
@@ -85,9 +92,11 @@
       <tr><td>–</td><td>Sepsis de muñón aórtico tras explante</td></tr>
     </tbody>
   </table>
+</div>
 
   <h2>4. Clasificación Bandík (microbiológica)*</h2>
-  <table class="tabla-clasificacion">
+  <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-clasificacion">
     <thead>
       <tr><th>Tipo</th><th>Características</th></tr>
     </thead>
@@ -96,9 +105,11 @@
       <tr><td>II (tardío)</td><td>Microorganismos de baja virulencia: <em>Staphylococcus epidermidis</em> y coagulasa‐negativos; Gram‐negativos; mixtas; >1 mes</td></tr>
     </tbody>
   </table>
+</div>
 
   <h2>5. Clasificación Brissonnière (temporal)*</h2>
-  <table class="tabla-clasificacion">
+  <div class="aorta-table" role="region" aria-label="Tabla con desplazamiento horizontal" tabindex="0">
+<table class="tabla-clasificacion">
     <thead>
       <tr><th>Periodo</th><th>Definición</th></tr>
     </thead>
@@ -107,6 +118,7 @@
       <tr><td>Tardía</td><td>>3 meses desde implante</td></tr>
     </tbody>
   </table>
+</div>
 
   <div class="nota-pie">
     * Szilagyi G.T. et al. “Classification of surgical‐site infections following vascular prosthetic implantation.” <em>J Vasc Surg.</em> 1969;1(3):208–210.<br>
@@ -125,6 +137,7 @@
     Szilagyi, G. T., Smith, R. R., et al. (1969). Classification of surgical‐site infections following vascular prosthetic implantation. <em>Journal of Vascular Surgery, 1</em>(3), 208–210.
   </p>
 
+</main>
 </body>
 </html>
 

@@ -8,7 +8,7 @@
   body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     line-height: 1.6;
-    background-color: #f4f7f9;
+    background-color: var(--aorta-bg);
     color: #333;
     margin: 0;
     padding: 20px;
@@ -22,9 +22,9 @@
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
   }
   h1 {
-    color: #003366; /* Azul oscuro */
+    color: var(--aorta-navy); /* Azul oscuro */
     text-align: center;
-    border-bottom: 2px solid #005a9c; /* Azul corporativo */
+    border-bottom: 2px solid var(--aorta-accent); /* Azul corporativo */
     padding-bottom: 15px;
     margin-bottom: 30px;
   }
@@ -39,7 +39,7 @@
   .recommendation h2 {
     margin-top: 0;
     font-size: 1.1em;
-    color: #003366;
+    color: var(--aorta-navy);
   }
   .recommendation p {
     margin-bottom: 10px;
@@ -79,10 +79,11 @@
     color: #dc3545;
   }
 </style>
+<link rel="stylesheet" href="../assets/aorta.css">
 </head>
 <body>
 
-<div class="container">
+<div class="container aorta-article">
   <h1>Recomendaciones de la Guía ESVS 2020 sobre Infección de Injertos Vasculares</h1>
 
   <!-- Diagnóstico y Microbiología -->
